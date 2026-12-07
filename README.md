@@ -1,0 +1,7 @@
+# AI-Assisted Abuse Report Triage
+
+- **The problem:** Refugees, especially women and girls, may face abuse but hesitate to report it because of stigma, safety concerns, or uncertainty about where to seek help. Delayed reports can also make it harder for support organizations to respond quickly.
+- **The prediction:** The AI would suggest a report category and urgency level so a trained NGO responder can prioritize follow-up. It would support triage, not decide whether an allegation is true or replace a safeguarding professional.
+- **The data:** With informed consent, the system could use report text, the language used, and only the contact or location details needed to arrange support. Secure, access-controlled NGO case records, reviewed and labeled by trained safeguarding staff, could provide examples for training and evaluation. Identifying details should be removed from model-training data where possible.
+- **The paradigm:** Supervised classification, because trained staff can label past reports by category and urgency, and the model can learn to predict those labels for new reports. Staff must review the suggestions before action is taken.
+- **The risks:** Reports written in less-represented languages or with unfamiliar expressions could be misclassified and receive a slower response. Collecting sensitive details could also expose people to harm if the data is accessed or shared improperly.
